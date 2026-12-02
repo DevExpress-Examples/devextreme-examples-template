@@ -33,12 +33,12 @@ describe('AppComponent', () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
 
-    expect(app.counter).toEqual(0);
-    expect(app.buttonText).toEqual('Click count: 0');
+    expect(app.counter()).toEqual(0);
+    expect(app.buttonText()).toEqual('Click count: 0');
 
     app.onClick({} as never);
 
-    expect(app.counter).toEqual(1);
-    expect(app.buttonText).toEqual('Click count: 1');
+    expect(app.counter()).toEqual(1);
+    expect(app.buttonText()).toEqual('Click count: 1');
   });
 });

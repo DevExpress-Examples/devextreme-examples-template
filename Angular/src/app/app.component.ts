@@ -1,5 +1,6 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxButtonModule, DxButtonTypes } from 'devextreme-angular/ui/button';
+import { Component, ChangeDetectionStrategy, computed, signal } from '@angular/core';
+import { DxButtonModule } from 'devextreme-angular/ui/button';
+import type { DxButtonTypes } from 'devextreme-angular/ui/button';
 
 @Component({
     selector: 'app-root',
@@ -11,12 +12,11 @@ import { DxButtonModule, DxButtonTypes } from 'devextreme-angular/ui/button';
 export class AppComponent {
   title = 'Angular';
 
-  counter = 0;
+  counter = signal(0);
 
-  buttonText = 'Click count: 0';
+  buttonText = computed(() => `Click count: ${this.counter()}`);
 
   onClick(_e: DxButtonTypes.ClickEvent): void {
-    this.counter++;
-    this.buttonText = `Click count: ${this.counter}`;
+    this.counter.update((value) => value + 1);
   }
 }
