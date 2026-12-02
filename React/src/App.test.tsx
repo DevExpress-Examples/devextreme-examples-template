@@ -1,8 +1,13 @@
 import { render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import App from './App.tsx';
 
-test('renders learn react link', () => {
+test('renders the button with the click count and increments it on click', async () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  const button = screen.getByRole('button', { name: 'Click count: 0' });
+  expect(button).toBeInTheDocument();
+
+  await userEvent.click(button);
+
+  expect(screen.getByRole('button', { name: 'Click count: 1' })).toBeInTheDocument();
 });
