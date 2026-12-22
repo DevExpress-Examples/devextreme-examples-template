@@ -24,8 +24,8 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
-    "devextreme": "26.2.2-beta",
-    "devextreme-dist": "26.2.2-beta",
+    "devextreme": "26.2.3",
+    "devextreme-dist": "26.2.3",
     "jquery": "^3.8.0"
   }
 }
