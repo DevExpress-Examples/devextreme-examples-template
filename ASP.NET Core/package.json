@@ -7,8 +7,8 @@
   },
   "dependencies": {
     "jquery": "3.8.0",
-    "devextreme-dist": "26.2.2-beta",
-    "devextreme-aspnet-data": "^5.1.0",
+    "devextreme-dist": "26.2.3",
+    "devextreme-aspnet-data": "^6.0.1",
     "bootstrap": "^5.3.9"
   }
 }
