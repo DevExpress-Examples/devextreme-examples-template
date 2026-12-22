@@ -24,8 +24,8 @@
     "@angular/platform-browser": "^22.3.0",
     "@angular/platform-browser-dynamic": "^22.3.0",
     "@angular/router": "^22.3.0",
-    "devextreme": "26.2.2-beta",
-    "devextreme-angular": "26.2.2-beta",
+    "devextreme": "26.2.3",
+    "devextreme-angular": "26.2.3",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
